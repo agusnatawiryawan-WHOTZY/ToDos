@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+/* CSS Variables */
+:root {
+    --primary: rgba(23, 37, 84, 1);
+    --primary-hover: rgba(30, 58, 138, 1);
+    --primary-light: rgba(239, 246, 255, 1);
+
+    --background: rgba(248, 250, 252, 1);
+    --surface: rgba(255, 255, 255, 1);
+
+    --text-primary: rgba(15, 23, 42, 1);
+    --text-secondary: rgba(100, 116, 139, 1);
+    --muted: rgba(148, 163, 184, 1);
+
+    --border: rgba(226, 232, 240, 1);
+
+    --success: rgba(22, 163, 74, 1);
+    --warning: rgba(217, 119, 6, 1);
+    --danger: rgba(220, 38, 38, 1);
+    --info: rgba(37, 99, 235, 1);
+}
+
+/* Tailwind Theme */
+@theme {
+    --color-primary: var(--primary);
+    --color-primary-hover: var(--primary-hover);
+    --color-primary-light: var(--primary-light);
+
+    --color-background: var(--background);
+    --color-surface: var(--surface);
+
+    --color-text-primary: var(--text-primary);
+    --color-text-secondary: var(--text-secondary);
+    --color-muted: var(--muted);
+
+    --color-border: var(--border);
+
+    --color-success: var(--success);
+    --color-warning: var(--warning);
+    --color-danger: var(--danger);
+    --color-info: var(--info);
+
+    --font-sans: "Manrope", sans-serif;
+    
+    /* Responsive Font Sizes */
+    --text-xs: clamp(0.7rem, 0.65rem + 0.15vw, 0.75rem);
+    --text-sm: clamp(0.8rem, 0.75rem + 0.2vw, 0.875rem);
+    --text-base: clamp(0.9rem, 0.85rem + 0.25vw, 1rem);
+    --text-lg: clamp(1rem, 0.95rem + 0.35vw, 1.125rem);
+    --text-xl: clamp(1.125rem, 1rem + 0.5vw, 1.25rem);
+    --text-2xl: clamp(1.35rem, 1.15rem + 0.8vw, 1.5rem);
+    --text-3xl: clamp(1.6rem, 1.3rem + 1.2vw, 1.875rem);
+    --text-4xl: clamp(1.9rem, 1.5rem + 1.8vw, 2.25rem);
+    --text-5xl: clamp(2.25rem, 1.7rem + 2.5vw, 3rem);
+}
