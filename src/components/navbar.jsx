@@ -9,10 +9,10 @@ export default function Navbar() {
           </div>
           <ul className="flex items-center gap-4 justify-center">
             <li>
-              <a href="#" className="text-md font-medium text-text-primary">MyTask</a>
+              <button type="button" className="text-md font-medium text-text-primary">MyTask</button>
             </li>
             <li>
-              <a href="#" className="text-md font-medium text-text-primary">Progress</a>
+              <button type="button" className="text-md font-medium text-text-primary">Progress</button>
             </li>
           </ul>
         </nav>

@@ -1,13 +1,13 @@
 import { useContext } from "react";
-import { ProvideData, TodoContext } from "../dataProviderContext";
+import {TodoContext } from "../dataProviderContext";
 import CardStastistik from "./cardStastistik";
 
 export default function CardsStastistik() {
-    const { array, setArray } = useContext(TodoContext);
+    const { array } = useContext(TodoContext);
 
-    const arrToDosFinish = array.filter((prevArr) => prevArr.isComplete == true ? [{ ...array, prevArr }] : false)
+    const arrToDosFinish = array.filter((prevArr) => prevArr.isComplete === true ? [{ ...array, prevArr }] : false)
 
-    const arrToDosNotFinish = array.filter((prevArr) => prevArr.isComplete == false ? [{ ...array, prevArr }] : false)
+    const arrToDosNotFinish = array.filter((prevArr) => prevArr.isComplete === false ? [{ ...array, prevArr }] : false)
 
     const datas = [
         {

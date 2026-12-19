@@ -10,7 +10,7 @@ export default function ListContainer({ array, arrFilter, transfer }) {
 
 
     function chekedListener(indexLine) {
-        transfer((prevArr) => prevArr.map((item, i) => i == indexLine ? { ...item, isComplete: !item.isComplete } : item))
+        transfer((prevArr) => prevArr.map((item, i) => i === indexLine ? { ...item, isComplete: !item.isComplete } : item))
     }
 
     function deleteList(indexDelete) {
@@ -26,7 +26,7 @@ export default function ListContainer({ array, arrFilter, transfer }) {
 
                         <div className="flexLeftList flex items-center gap-3.5">
                             <input type="checkbox" id="listDoneCheck" className="bg-primary text-white w-4 h-4" checked={element.isComplete} onChange={() => chekedListener(index)} />
-                            <h4 className={`text-lg ${element.isComplete == true ? 'line-through' : ''}`}> {element.tasks}</h4>
+                            <h4 className={`text-lg ${element.isComplete === true ? 'line-through' : ''}`}> {element.tasks}</h4>
                         </div>
 
                         <div className="flexRightList flex items-center gap-2">

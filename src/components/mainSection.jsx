@@ -9,11 +9,11 @@ export default function MainSection() {
     const [arrayFilter, setArrayFilter] = useState("All")
 
     let arFilter = [];
-    const arrayAktif = array.filter((prevObj) => prevObj.isComplete == false)
-    const arrayComplete = array.filter((prevObj) => prevObj.isComplete == true)
+    const arrayAktif = array.filter((prevObj) => prevObj.isComplete === false)
+    const arrayComplete = array.filter((prevObj) => prevObj.isComplete === true)
 
     function notif(filter) {
-        if (filter == "Complete") {
+        if (filter === "Complete") {
             alert("Ups.. Tugasmu Belum Selesai, Kerjakan Tugasmu !!!😒")
         } else {
             alert("Yeyy tugasmu sudah selesai semua !!!👌")
@@ -21,10 +21,10 @@ export default function MainSection() {
         setArrayFilter("All")
     }
 
-    if (arrayFilter == "Complete" && array.length > 0) {
+    if (arrayFilter === "Complete" && array.length > 0) {
         arrayComplete.length > 0 ? arFilter = arrayComplete : notif("Complete")
 
-    } else if (arrayFilter == "Aktive" && array.length > 0) {
+    } else if (arrayFilter === "Aktive" && array.length > 0) {
         arrayAktif.length > 0 ? arFilter = arrayAktif : notif("Aktive")
     } else {
         arFilter = array
@@ -33,7 +33,7 @@ export default function MainSection() {
     function list() {
 
         let output = ""
-        if (array !== null && array.length != 0) {
+        if (array !== null && array.length !== 0) {
             output = <ListContainer array={array} arrFilter={arFilter} transfer={setArray} />
         } else {
             output = <>
@@ -58,13 +58,13 @@ export default function MainSection() {
                     </div>
 
                     <div className="flexHeadRight flex gap-2 border rounded-2xl border-muted ">
-                        <button type="button" id="filterAll" className={`${arrayFilter == "All" ? 'bg-primary text-white' : ''} transition-all duration-200 hover:bg-primary hover:text-white min-w-4 p-3 rounded-2xl`} onClick={() => setArrayFilter("All")}>
+                        <button type="button" id="filterAll" className={`${arrayFilter === "All" ? 'bg-primary text-white' : ''} transition-all duration-200 hover:bg-primary hover:text-white min-w-4 p-3 rounded-2xl`} onClick={() => setArrayFilter("All")}>
                             All
                         </button>
-                        <button type="button" id="active" className={`${arrayFilter == "Aktive" ? 'bg-primary text-white' : ''} transition-all duration-200 hover:bg-primary hover:text-white min-w-4 p-3 rounded-2xl`} onClick={() => setArrayFilter("Aktive")}>
+                        <button type="button" id="active" className={`${arrayFilter === "Aktive" ? 'bg-primary text-white' : ''} transition-all duration-200 hover:bg-primary hover:text-white min-w-4 p-3 rounded-2xl`} onClick={() => setArrayFilter("Aktive")}>
                             Active
                         </button>
-                        <button type="button" id="Completed" className={`${arrayFilter == "Complete" ? 'bg-primary text-white' : ''} transition-all duration-200 hover:bg-primary hover:text-white min-w-4 p-3 rounded-2xl`} onClick={() => setArrayFilter("Complete")}>
+                        <button type="button" id="Completed" className={`${arrayFilter === "Complete" ? 'bg-primary text-white' : ''} transition-all duration-200 hover:bg-primary hover:text-white min-w-4 p-3 rounded-2xl`} onClick={() => setArrayFilter("Complete")}>
                             Completed
                         </button>
                     </div>
