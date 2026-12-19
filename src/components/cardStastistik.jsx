@@ -10,7 +10,7 @@ export default function CardStastistik({ judul, icon, total, deskripsi, idItem }
             colorIcon = 'text-warning'
             bgIcon = 'bg-warning/10'
             break;
-        case 2:
+        default:
             colorIcon = 'text-success'
             bgIcon = 'bg-success/10'
             break;

@@ -282,7 +282,7 @@
     border-radius: 15px;
   }
   .rounded-full {
-    border-radius: calc(infinity * 1px);
+    border-radius: 9999px;
   }
   .rounded-xl {
     border-radius: var(--radius-xl);

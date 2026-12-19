@@ -4,7 +4,7 @@ export default function Addbar({ fungsiTransfer }) {
     const inputList = useRef(null);
 
     function listAdd() {
-        if (inputList.current.value == "") {
+        if (inputList.current.value === "") {
             alert("Isikan tugas kamu")
             return
         } else {
