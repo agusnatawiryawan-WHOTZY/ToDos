@@ -4,7 +4,7 @@ export default function CardStastistik({ judul, icon, total, deskripsi, idItem }
     switch (idItem) {
         case 0:
             colorIcon = 'text-primary'
-            bgIcon = 'bg-primary/10'
+            bgIcon = 'bg-primary-subtle'
             break;
         case 1:
             colorIcon = 'text-warning'
