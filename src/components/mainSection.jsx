@@ -1,6 +1,6 @@
 import { useContext } from "react"
 import { useState } from "react"
-import { ProvideData, TodoContext } from "../dataProviderContext"
+import { TodoContext } from "../dataProviderContext"
 import ListContainer from "./listContainer"
 import Addbar from "./addBar"
 
