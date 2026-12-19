@@ -22,7 +22,7 @@ export default function CardStastistik({ judul, icon, total, deskripsi, idItem }
                 <h4 className="text-muted text-base">
                     {judul}
                 </h4>
-                <span className={` containerIkon p-3 flex justify-center items-center ${bgIcon} rounded-[999px] `}>
+                <span className={` containerIkon p-3 flex justify-center items-center ${bgIcon} rounded-4xl `}>
                     <span className={`material-symbols-rounded text-lg ${colorIcon} `}>
                         {icon}
                     </span>
